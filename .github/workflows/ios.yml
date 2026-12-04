@@ -1,0 +1,49 @@
+name: iOS Build
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode 26.2
+        run: |
+          if [ -d /Applications/Xcode_26.2.app ]; then
+            sudo xcode-select -s /Applications/Xcode_26.2.app
+          else
+            echo "Xcode 26.2 not installed; using the runner default. Available:"
+            ls -d /Applications/Xcode*.app || true
+          fi
+          xcodebuild -version
+      - name: Resolve Swift packages
+        run: |
+          # A -target build never builds the SPM package targets first, so
+          # the ZsignC C++ target's generated module map is missing and the
+          # Clang scan fails for every module (Bitrise primary #4). Resolve
+          # first, then always build/test by -scheme.
+          xcodebuild -resolvePackageDependencies \
+            -project HAoSign.xcodeproj \
+            -scheme HAoSign
+      - name: Build for simulator (unsigned)
+        run: |
+          xcodebuild -project HAoSign.xcodeproj \
+            -scheme HAoSign \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+      - name: Run unit tests (simulator)
+        run: |
+          xcodebuild -project HAoSign.xcodeproj \
+            -scheme HAoSign \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'platform=iOS Simulator,name=iPhone 17,OS=latest' \
+            CODE_SIGNING_ALLOWED=NO \
+            test

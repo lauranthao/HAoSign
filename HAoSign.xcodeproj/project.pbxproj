@@ -15,6 +15,26 @@
 		100000000000000000000045 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000036 /* Assets.xcassets */; };
 		100000000000000000000046 /* HAoSignTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000038 /* HAoSignTests.swift */; };
 		100000000000000000000047 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000037 /* PrivacyInfo.xcprivacy */; };
+		100000000000000000000104 /* Zsign in Frameworks */ = {isa = PBXBuildFile; productRef = 100000000000000000000102 /* Zsign */; };
+		100000000000000000000105 /* Zip in Frameworks */ = {isa = PBXBuildFile; productRef = 100000000000000000000103 /* Zip */; };
+		100000000000000000000123 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000110 /* Keychain.swift */; };
+		100000000000000000000124 /* ProvisioningProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000111 /* ProvisioningProfile.swift */; };
+		100000000000000000000125 /* Entitlements.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000112 /* Entitlements.swift */; };
+		100000000000000000000126 /* CertificateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000113 /* CertificateStore.swift */; };
+		100000000000000000000127 /* AppLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000114 /* AppLibrary.swift */; };
+		100000000000000000000128 /* AppBundleInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000115 /* AppBundleInfo.swift */; };
+		100000000000000000000129 /* ZsignBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000116 /* ZsignBridge.swift */; };
+		100000000000000000000130 /* SigningService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000117 /* SigningService.swift */; };
+		100000000000000000000131 /* InstallService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000118 /* InstallService.swift */; };
+		100000000000000000000132 /* IncomingFileRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000119 /* IncomingFileRouter.swift */; };
+		100000000000000000000133 /* SignView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000120 /* SignView.swift */; };
+		100000000000000000000134 /* InstallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000121 /* InstallView.swift */; };
+		100000000000000000000135 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000122 /* ShareSheet.swift */; };
+		100000000000000000000141 /* ProvisioningProfileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000136 /* ProvisioningProfileTests.swift */; };
+		100000000000000000000142 /* EntitlementsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000137 /* EntitlementsTests.swift */; };
+		100000000000000000000143 /* InstallManifestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000138 /* InstallManifestTests.swift */; };
+		100000000000000000000144 /* KeychainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000139 /* KeychainTests.swift */; };
+		100000000000000000000145 /* AppBundleInfoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000140 /* AppBundleInfoTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,32 +53,51 @@
 		100000000000000000000036 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		100000000000000000000037 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		100000000000000000000038 /* HAoSignTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HAoSignTests.swift; sourceTree = "<group>"; };
+		100000000000000000000110 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		100000000000000000000111 /* ProvisioningProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProvisioningProfile.swift; sourceTree = "<group>"; };
+		100000000000000000000112 /* Entitlements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entitlements.swift; sourceTree = "<group>"; };
+		100000000000000000000113 /* CertificateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateStore.swift; sourceTree = "<group>"; };
+		100000000000000000000114 /* AppLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLibrary.swift; sourceTree = "<group>"; };
+		100000000000000000000115 /* AppBundleInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBundleInfo.swift; sourceTree = "<group>"; };
+		100000000000000000000116 /* ZsignBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZsignBridge.swift; sourceTree = "<group>"; };
+		100000000000000000000117 /* SigningService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SigningService.swift; sourceTree = "<group>"; };
+		100000000000000000000118 /* InstallService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallService.swift; sourceTree = "<group>"; };
+		100000000000000000000119 /* IncomingFileRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomingFileRouter.swift; sourceTree = "<group>"; };
+		100000000000000000000120 /* SignView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignView.swift; sourceTree = "<group>"; };
+		100000000000000000000121 /* InstallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallView.swift; sourceTree = "<group>"; };
+		100000000000000000000122 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		100000000000000000000136 /* ProvisioningProfileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProvisioningProfileTests.swift; sourceTree = "<group>"; };
+		100000000000000000000137 /* EntitlementsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementsTests.swift; sourceTree = "<group>"; };
+		100000000000000000000138 /* InstallManifestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallManifestTests.swift; sourceTree = "<group>"; };
+		100000000000000000000139 /* KeychainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainTests.swift; sourceTree = "<group>"; };
+		100000000000000000000140 /* AppBundleInfoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBundleInfoTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		100000000000000000000051 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		100000000000000000000051 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000104 /* Zsign in Frameworks */, 100000000000000000000105 /* Zip in Frameworks */); runOnlyForDeploymentPostprocessing = 0; };
 		100000000000000000000054 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		100000000000000000000010 /* HAoSign */ = {isa = PBXGroup; children = (100000000000000000000011 /* Sources */, 100000000000000000000016 /* Tests */, 100000000000000000000018 /* Products */); sourceTree = "<group>"; };
 		100000000000000000000011 /* Sources */ = {isa = PBXGroup; children = (100000000000000000000012 /* HAoSign */); path = Sources; sourceTree = "<group>"; };
-		100000000000000000000012 /* HAoSign */ = {isa = PBXGroup; children = (100000000000000000000013 /* App */, 100000000000000000000014 /* Features */, 100000000000000000000015 /* Resources */); path = HAoSign; sourceTree = "<group>"; };
+		100000000000000000000012 /* HAoSign */ = {isa = PBXGroup; children = (100000000000000000000013 /* App */, 100000000000000000000150 /* Services */, 100000000000000000000014 /* Features */, 100000000000000000000015 /* Resources */); path = HAoSign; sourceTree = "<group>"; };
 		100000000000000000000013 /* App */ = {isa = PBXGroup; children = (100000000000000000000030 /* HAoSignApp.swift */, 100000000000000000000031 /* ContentView.swift */); path = App; sourceTree = "<group>"; };
-		100000000000000000000014 /* Features */ = {isa = PBXGroup; children = (100000000000000000000032 /* CertificatesView.swift */, 100000000000000000000033 /* AppsView.swift */, 100000000000000000000034 /* SettingsView.swift */); path = Features; sourceTree = "<group>"; };
+		100000000000000000000150 /* Services */ = {isa = PBXGroup; children = (100000000000000000000110 /* Keychain.swift */, 100000000000000000000111 /* ProvisioningProfile.swift */, 100000000000000000000112 /* Entitlements.swift */, 100000000000000000000113 /* CertificateStore.swift */, 100000000000000000000114 /* AppLibrary.swift */, 100000000000000000000115 /* AppBundleInfo.swift */, 100000000000000000000116 /* ZsignBridge.swift */, 100000000000000000000117 /* SigningService.swift */, 100000000000000000000118 /* InstallService.swift */, 100000000000000000000119 /* IncomingFileRouter.swift */); path = Services; sourceTree = "<group>"; };
+		100000000000000000000014 /* Features */ = {isa = PBXGroup; children = (100000000000000000000032 /* CertificatesView.swift */, 100000000000000000000033 /* AppsView.swift */, 100000000000000000000034 /* SettingsView.swift */, 100000000000000000000120 /* SignView.swift */, 100000000000000000000121 /* InstallView.swift */, 100000000000000000000122 /* ShareSheet.swift */); path = Features; sourceTree = "<group>"; };
 		100000000000000000000015 /* Resources */ = {isa = PBXGroup; children = (100000000000000000000035 /* Info.plist */, 100000000000000000000036 /* Assets.xcassets */, 100000000000000000000037 /* PrivacyInfo.xcprivacy */); path = Resources; sourceTree = "<group>"; };
 		100000000000000000000016 /* Tests */ = {isa = PBXGroup; children = (100000000000000000000017 /* HAoSignTests */); path = Tests; sourceTree = "<group>"; };
-		100000000000000000000017 /* HAoSignTests */ = {isa = PBXGroup; children = (100000000000000000000038 /* HAoSignTests.swift */); path = HAoSignTests; sourceTree = "<group>"; };
+		100000000000000000000017 /* HAoSignTests */ = {isa = PBXGroup; children = (100000000000000000000038 /* HAoSignTests.swift */, 100000000000000000000136 /* ProvisioningProfileTests.swift */, 100000000000000000000137 /* EntitlementsTests.swift */, 100000000000000000000138 /* InstallManifestTests.swift */, 100000000000000000000139 /* KeychainTests.swift */, 100000000000000000000140 /* AppBundleInfoTests.swift */); path = HAoSignTests; sourceTree = "<group>"; };
 		100000000000000000000018 /* Products */ = {isa = PBXGroup; children = (100000000000000000000020 /* HAoSign.app */, 100000000000000000000021 /* HAoSignTests.xctest */); name = Products; sourceTree = "<group>"; };
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		100000000000000000000002 /* HAoSign */ = {isa = PBXNativeTarget; buildConfigurationList = 100000000000000000000081 /* Build configuration list for PBXNativeTarget "HAoSign" */; buildPhases = (100000000000000000000050 /* Sources */, 100000000000000000000051 /* Frameworks */, 100000000000000000000052 /* Resources */); buildRules = (); dependencies = (); name = HAoSign; productName = HAoSign; productReference = 100000000000000000000020 /* HAoSign.app */; productType = "com.apple.product-type.application"; };
+		100000000000000000000002 /* HAoSign */ = {isa = PBXNativeTarget; buildConfigurationList = 100000000000000000000081 /* Build configuration list for PBXNativeTarget "HAoSign" */; buildPhases = (100000000000000000000050 /* Sources */, 100000000000000000000051 /* Frameworks */, 100000000000000000000052 /* Resources */); buildRules = (); dependencies = (); name = HAoSign; packageProductDependencies = (100000000000000000000102 /* Zsign */, 100000000000000000000103 /* Zip */); productName = HAoSign; productReference = 100000000000000000000020 /* HAoSign.app */; productType = "com.apple.product-type.application"; };
 		100000000000000000000003 /* HAoSignTests */ = {isa = PBXNativeTarget; buildConfigurationList = 100000000000000000000082 /* Build configuration list for PBXNativeTarget "HAoSignTests" */; buildPhases = (100000000000000000000053 /* Sources */, 100000000000000000000054 /* Frameworks */, 100000000000000000000055 /* Resources */); buildRules = (); dependencies = (100000000000000000000060 /* PBXTargetDependency */); name = HAoSignTests; productName = HAoSignTests; productReference = 100000000000000000000021 /* HAoSignTests.xctest */; productType = "com.apple.product-type.bundle.unit-test"; };
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		100000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 2620; LastUpgradeCheck = 2620; TargetAttributes = {100000000000000000000002 = {CreatedOnToolsVersion = 26.2; }; 100000000000000000000003 = {CreatedOnToolsVersion = 26.2; }; }; }; buildConfigurationList = 100000000000000000000080 /* Build configuration list for PBXProject "HAoSign" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 100000000000000000000010; productRefGroup = 100000000000000000000018 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (100000000000000000000002 /* HAoSign */, 100000000000000000000003 /* HAoSignTests */); };
+		100000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 2620; LastUpgradeCheck = 2620; TargetAttributes = {100000000000000000000002 = {CreatedOnToolsVersion = 26.2; }; 100000000000000000000003 = {CreatedOnToolsVersion = 26.2; }; }; }; buildConfigurationList = 100000000000000000000080 /* Build configuration list for PBXProject "HAoSign" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 100000000000000000000010; packageReferences = (100000000000000000000100 /* Zsign-Package */, 100000000000000000000101 /* Zip */); productRefGroup = 100000000000000000000018 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (100000000000000000000002 /* HAoSign */, 100000000000000000000003 /* HAoSignTests */); };
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
@@ -67,8 +106,8 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		100000000000000000000050 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000040 /* HAoSignApp.swift in Sources */, 100000000000000000000041 /* ContentView.swift in Sources */, 100000000000000000000042 /* CertificatesView.swift in Sources */, 100000000000000000000043 /* AppsView.swift in Sources */, 100000000000000000000044 /* SettingsView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
-		100000000000000000000053 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000046 /* HAoSignTests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		100000000000000000000050 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000040 /* HAoSignApp.swift in Sources */, 100000000000000000000041 /* ContentView.swift in Sources */, 100000000000000000000042 /* CertificatesView.swift in Sources */, 100000000000000000000043 /* AppsView.swift in Sources */, 100000000000000000000044 /* SettingsView.swift in Sources */, 100000000000000000000123 /* Keychain.swift in Sources */, 100000000000000000000124 /* ProvisioningProfile.swift in Sources */, 100000000000000000000125 /* Entitlements.swift in Sources */, 100000000000000000000126 /* CertificateStore.swift in Sources */, 100000000000000000000127 /* AppLibrary.swift in Sources */, 100000000000000000000128 /* AppBundleInfo.swift in Sources */, 100000000000000000000129 /* ZsignBridge.swift in Sources */, 100000000000000000000130 /* SigningService.swift in Sources */, 100000000000000000000131 /* InstallService.swift in Sources */, 100000000000000000000132 /* IncomingFileRouter.swift in Sources */, 100000000000000000000133 /* SignView.swift in Sources */, 100000000000000000000134 /* InstallView.swift in Sources */, 100000000000000000000135 /* ShareSheet.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		100000000000000000000053 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000046 /* HAoSignTests.swift in Sources */, 100000000000000000000141 /* ProvisioningProfileTests.swift in Sources */, 100000000000000000000142 /* EntitlementsTests.swift in Sources */, 100000000000000000000143 /* InstallManifestTests.swift in Sources */, 100000000000000000000144 /* KeychainTests.swift in Sources */, 100000000000000000000145 /* AppBundleInfoTests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -89,6 +128,16 @@
 		100000000000000000000081 /* Build configuration list for PBXNativeTarget "HAoSign" */ = {isa = XCConfigurationList; buildConfigurations = (100000000000000000000072 /* Debug */, 100000000000000000000073 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		100000000000000000000082 /* Build configuration list for PBXNativeTarget "HAoSignTests" */ = {isa = XCConfigurationList; buildConfigurations = (100000000000000000000074 /* Debug */, 100000000000000000000075 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		100000000000000000000100 /* Zsign-Package */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/claration/zsign"; requirement = {kind = branch; branch = package; }; };
+		100000000000000000000101 /* Zip */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/marmelroy/Zip"; requirement = {kind = upToNextMinorVersion; minimumVersion = 2.1.0; }; };
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		100000000000000000000102 /* Zsign */ = {isa = XCSwiftPackageProductDependency; package = 100000000000000000000100 /* Zsign-Package */; productName = Zsign; };
+		100000000000000000000103 /* Zip */ = {isa = XCSwiftPackageProductDependency; package = 100000000000000000000101 /* Zip */; productName = Zip; };
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 100000000000000000000001 /* Project object */;
 }

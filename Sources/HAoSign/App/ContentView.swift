@@ -1,14 +1,31 @@
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject private var router: IncomingFileRouter
+    @State private var selectedTab = 0
+
     var body: some View {
-        TabView {
+        TabView(selection: $selectedTab) {
             CertificatesView()
                 .tabItem { Label("证书", systemImage: "key.fill") }
+                .tag(0)
             AppsView()
                 .tabItem { Label("应用", systemImage: "square.stack.3d.up.fill") }
+                .tag(1)
             SettingsView()
                 .tabItem { Label("设置", systemImage: "gearshape.fill") }
+                .tag(2)
+        }
+        .onChange(of: router.pending) { pending in
+            // A file opened from outside jumps to the tab that handles it.
+            switch pending {
+            case .ipa:
+                selectedTab = 1
+            case .p12, .mobileprovision:
+                selectedTab = 0
+            case .none:
+                break
+            }
         }
     }
 }

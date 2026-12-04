@@ -33,13 +33,42 @@ struct SettingsView: View {
 struct LicenceView: View {
     var body: some View {
         ScrollView {
-            Text("HAoSign 后续版本会在这里列出用到的第三方开源声明。")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding()
+            VStack(alignment: .leading, spacing: 16) {
+                Text("HAoSign 的代码是自己写的。签名等底层能力来自下面这些开源项目，按它们的许可证使用，完整许可证文本见各自的仓库。")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                LicenceEntry(
+                    name: "zsign",
+                    detail: "MIT License\nCopyright (c) 2026 zhlynn\n\n手机上的 IPA 签名引擎。HAoSign 以依赖的形式使用它，不改它的代码。"
+                )
+                LicenceEntry(
+                    name: "OpenSSL",
+                    detail: "Apache License 2.0\n\nzsign 依赖的加密库，负责证书与签名运算。"
+                )
+                LicenceEntry(
+                    name: "Zip",
+                    detail: "MIT License\nCopyright (c) 2015 Roy Marmelstein\n\nIPA 的解包与打包。"
+                )
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding()
         }
         .navigationTitle("开源许可与致谢")
         .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+private struct LicenceEntry: View {
+    let name: String
+    let detail: String
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(name)
+                .font(.headline)
+            Text(detail)
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+        }
     }
 }

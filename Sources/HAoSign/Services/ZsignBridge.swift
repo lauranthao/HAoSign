@@ -37,8 +37,13 @@ enum ZsignBridge {
     /// signing library itself uses, after its one-time OpenSSL warm-up.
     static func checkP12Password(p12Path: String, password: String, provisionPath: String) -> Bool {
         // Warm-up: parsing the profile once makes the p12 check reliable.
-        password_check_fix(provisionPath as NSString)
-        return p12_password_check(p12Path as NSString, password as NSString)
+        // NOTE: the C functions take NSString * in the header, but Swift's
+        // Clang importer maps NSString * parameters of free C functions to
+        // String — so pass plain Strings, not NSString (Bitrise #5 failed
+        // on `as NSString` here: "cannot convert value of type 'NSString'
+        // to expected argument type 'String'").
+        password_check_fix(provisionPath)
+        return p12_password_check(p12Path, password)
     }
 
     /// Ask Apple's OCSP responder whether the certificate is still good.

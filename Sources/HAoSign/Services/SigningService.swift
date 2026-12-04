@@ -190,7 +190,7 @@ enum SigningService {
         }
         let signedIPA = signedDir.appendingPathComponent("\(app.displayName)-signed.ipa")
         do {
-            try Zip.zipFiles([payloadDir], zipFilePath: signedIPA, password: nil, progress: nil)
+            try Zip.zipFiles(paths: [payloadDir], zipFilePath: signedIPA, password: nil, progress: nil)
         } catch {
             throw SigningError.zipFailed
         }

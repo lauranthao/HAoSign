@@ -226,7 +226,7 @@ final class InstallSession: ObservableObject {
                     self.server = server
                     self.itmsURL = itms
                     self.state = .installing(port: server.port)
-                    let opened = UIApplication.shared.open(itms)
+                    let opened = await UIApplication.shared.open(itms)
                     if !opened {
                         server.stop()
                         self.server = nil

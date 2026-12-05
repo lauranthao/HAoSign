@@ -116,6 +116,15 @@ final class CertificateStore: ObservableObject {
         provisionURL: URL,
         password: String
     ) throws -> Certificate {
+        // Files picked from the Files app (and files opened from another
+        // app) arrive as security-scoped URLs: reading them without
+        // claiming access fails on device. The IPA import already does
+        // this; the certificate import missed it, so a certificate stored
+        // outside the app could never be read.
+        let p12Scope = p12URL.startAccessingSecurityScopedResource()
+        defer { if p12Scope { p12URL.stopAccessingSecurityScopedResource() } }
+        let provisionScope = provisionURL.startAccessingSecurityScopedResource()
+        defer { if provisionScope { provisionURL.stopAccessingSecurityScopedResource() } }
         let p12Data: Data
         let provisionData: Data
         do {

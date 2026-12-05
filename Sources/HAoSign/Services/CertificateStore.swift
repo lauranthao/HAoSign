@@ -4,7 +4,7 @@ import Foundation
 /// this phone under Documents/Certificates/<id>/.
 ///
 /// The .p12 password lives in the Keychain, never in the metadata file.
-struct Certificate: Identifiable, Codable, Equatable {
+struct Certificate: Identifiable, Codable, Equatable, Hashable {
     let id: UUID
     /// Profile display name.
     var name: String
